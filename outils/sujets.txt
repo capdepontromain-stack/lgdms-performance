@@ -63,7 +63,7 @@ verifier-sa-voiture-avant-les-vacances-de-fin-d-annee-saint-gilles | FAIT le 26/
 mecanicien-a-domicile-la-saline-les-bains-hermitage-vacances | FAIT le 27/11/2026
 entretien-voiture-trois-bassins-routes-pentues | FAIT le 28/11/2026
 voiture-qui-cale-a-l-arret-ou-au-feu | FAIT le 29/11/2026
-voyant-abs-esp-allume-que-faire | Voyant ABS ou ESP allumé : peut-on rouler et que vérifier ? | priorité 2 ; capteurs de roue, humidité, diagnostic (pas de bricolage freins)
+voyant-abs-esp-allume-que-faire | FAIT le 30/11/2026
 direction-dure-ou-bruyante-en-manoeuvre | Direction dure ou qui grince en manœuvre : les causes | priorité 2 ; assistance, liquide, rotules, parkings de Saint-Paul
 bruit-en-virage-cardan-roulement | Claquement en virage ou bourdonnement en roulant : cardan ou roulement ? | priorité 2 ; reconnaître le bruit, contrôle sur pont à La Saline les Hauts
 liquide-de-refroidissement-quand-le-changer | Liquide de refroidissement : quand le changer sous la chaleur de l'Ouest | priorité 2 ; niveau, couleur, jamais ouvrir à chaud
