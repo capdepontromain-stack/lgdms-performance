@@ -67,5 +67,5 @@ voyant-abs-esp-allume-que-faire | FAIT le 30/11/2026
 direction-dure-ou-bruyante-en-manoeuvre | FAIT le 01/12/2026
 bruit-en-virage-cardan-roulement | FAIT le 02/12/2026
 liquide-de-refroidissement-quand-le-changer | FAIT le 03/12/2026
-odeur-de-moisi-clim-filtre-habitacle-saison-des-pluies | Odeur de moisi dans la voiture en saison des pluies : filtre d'habitacle et clim | priorité 2 ; angle humidité, différent de l'article clim du 28/10
+odeur-de-moisi-clim-filtre-habitacle-saison-des-pluies | FAIT le 04/12/2026
 entretien-voiture-hybride-ce-que-fait-un-mecanicien | Voiture hybride : quel entretien chez un mécanicien indépendant ? | priorité 3 ; vidange, freins, pneus, diagnostic ; jamais toucher la haute tension
