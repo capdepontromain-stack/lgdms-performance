@@ -52,7 +52,7 @@ preparation-performance-par-ou-commencer | FAIT le 21/11/2026
 jantes-alu-choisir-taille-deport-entraxe | FAIT le 23/11/2026
 freinage-sport-plaquettes-disques-quand-ameliorer | FAIT le 24/11/2026
 suspension-sport-ressorts-courts-ou-combines | FAIT le 25/11/2026
-reprogrammation-moteur-questions-a-se-poser | Reprogrammation moteur : les questions à se poser avant | fiabilité, garantie, entretien, usage réel, prudence
+reprogrammation-moteur-questions-a-se-poser | FAIT le 05/12/2026
 entretien-voiture-sportive-plus-souvent | Pourquoi une voiture préparée s'entretient plus souvent | huile, freins, pneus, contrôles réguliers
 filtre-a-air-sport-utile-ou-pas | Filtre à air sport : gadget ou vrai plus ? | bruit, débit, entretien, réalités
 voiture-ancienne-youngtimer-entretien-reunion | Entretenir une voiture ancienne ou une youngtimer à La Réunion | pièces, humidité, caoutchoucs, patience
@@ -69,3 +69,15 @@ bruit-en-virage-cardan-roulement | FAIT le 02/12/2026
 liquide-de-refroidissement-quand-le-changer | FAIT le 03/12/2026
 odeur-de-moisi-clim-filtre-habitacle-saison-des-pluies | FAIT le 04/12/2026
 entretien-voiture-hybride-ce-que-fait-un-mecanicien | Voiture hybride : quel entretien chez un mécanicien indépendant ? | priorité 3 ; vidange, freins, pneus, diagnostic ; jamais toucher la haute tension
+
+## Idées ajoutées le 05/12/2026 (saison chaude et cyclonique, vacances, rentrée de janvier)
+carrosserie-rayure-bosse-parking-saint-gilles | Rayure ou petite bosse sur un parking à Saint-Gilles : que faire ? | priorité 1 ; carrosserie, retouche, débosselage, devis gratuit à La Saline les Hauts
+jante-rayee-trottoir-reparer-ou-remplacer-saint-paul | Jante rayée contre un trottoir à Saint-Paul : réparer ou remplacer ? | priorité 1 ; jantes, voile, fissure, équilibrage, sécurité
+utilitaire-artisan-entretien-le-port-sans-immobiliser | Utilitaire d'artisan au Port : l'entretenir sans perdre une journée | priorité 1 ; entretien sur le chantier ou le parking, Le Port, La Possession, Cambaie
+volant-qui-vibre-a-vitesse-route-des-tamarins | Volant qui vibre sur la route des Tamarins : équilibrage ou autre ? | priorité 2 ; équilibrage, jante voilée, pneu déformé, disques
+voyant-pression-pneus-allume-capteur-ou-crevaison | Voyant de pression des pneus allumé : capteur ou crevaison lente ? | priorité 2 ; TPMS, réinitialisation, chaleur, valves
+aquaplaning-pluies-tropicales-pneus-reflexes | Aquaplaning sous les pluies tropicales : pneus et bons réflexes | priorité 2 ; profondeur de sculpture, pression, vitesse, ravines (sans chiffre réglementaire ferme)
+phares-jaunis-opaques-soleil-reunion | Phares jaunis ou opaques à cause du soleil : que faire ? | priorité 2 ; rénovation, éclairage la nuit dans les Hauts, contrôle technique « renseignez-vous »
+courroie-accessoires-qui-siffle-temps-humide | Courroie qui siffle au démarrage par temps humide : grave ou pas ? | priorité 2 ; courroie d'accessoires, galet, tendeur, saison des pluies
+voiture-immobilisee-pendant-les-vacances-batterie-pneus | Voiture qui ne roule pas pendant les vacances : batterie, pneus, freins | priorité 2 ; départ en métropole, chaleur, disques rouillés, redémarrage
+ventilateur-qui-tourne-apres-arret-moteur | Ventilateur qui tourne après l'arrêt du moteur : normal ou pas ? | priorité 2 ; chaleur de l'Ouest, refroidissement, relais, batterie qui se vide
