@@ -71,7 +71,7 @@ odeur-de-moisi-clim-filtre-habitacle-saison-des-pluies | FAIT le 04/12/2026
 entretien-voiture-hybride-ce-que-fait-un-mecanicien | Voiture hybride : quel entretien chez un mécanicien indépendant ? | priorité 3 ; vidange, freins, pneus, diagnostic ; jamais toucher la haute tension
 
 ## Idées ajoutées le 05/12/2026 (saison chaude et cyclonique, vacances, rentrée de janvier)
-carrosserie-rayure-bosse-parking-saint-gilles | Rayure ou petite bosse sur un parking à Saint-Gilles : que faire ? | priorité 1 ; carrosserie, retouche, débosselage, devis gratuit à La Saline les Hauts
+carrosserie-rayure-bosse-parking-saint-gilles | FAIT le 07/12/2026
 jante-rayee-trottoir-reparer-ou-remplacer-saint-paul | Jante rayée contre un trottoir à Saint-Paul : réparer ou remplacer ? | priorité 1 ; jantes, voile, fissure, équilibrage, sécurité
 utilitaire-artisan-entretien-le-port-sans-immobiliser | Utilitaire d'artisan au Port : l'entretenir sans perdre une journée | priorité 1 ; entretien sur le chantier ou le parking, Le Port, La Possession, Cambaie
 volant-qui-vibre-a-vitesse-route-des-tamarins | Volant qui vibre sur la route des Tamarins : équilibrage ou autre ? | priorité 2 ; équilibrage, jante voilée, pneu déformé, disques
