@@ -73,7 +73,7 @@ entretien-voiture-hybride-ce-que-fait-un-mecanicien | Voiture hybride : quel ent
 ## Idées ajoutées le 05/12/2026 (saison chaude et cyclonique, vacances, rentrée de janvier)
 carrosserie-rayure-bosse-parking-saint-gilles | FAIT le 07/12/2026
 jante-rayee-trottoir-reparer-ou-remplacer-saint-paul | FAIT le 08/12/2026
-utilitaire-artisan-entretien-le-port-sans-immobiliser | Utilitaire d'artisan au Port : l'entretenir sans perdre une journée | priorité 1 ; entretien sur le chantier ou le parking, Le Port, La Possession, Cambaie
+utilitaire-artisan-entretien-le-port-sans-immobiliser | FAIT le 09/12/2026
 volant-qui-vibre-a-vitesse-route-des-tamarins | Volant qui vibre sur la route des Tamarins : équilibrage ou autre ? | priorité 2 ; équilibrage, jante voilée, pneu déformé, disques
 voyant-pression-pneus-allume-capteur-ou-crevaison | Voyant de pression des pneus allumé : capteur ou crevaison lente ? | priorité 2 ; TPMS, réinitialisation, chaleur, valves
 aquaplaning-pluies-tropicales-pneus-reflexes | Aquaplaning sous les pluies tropicales : pneus et bons réflexes | priorité 2 ; profondeur de sculpture, pression, vitesse, ravines (sans chiffre réglementaire ferme)
