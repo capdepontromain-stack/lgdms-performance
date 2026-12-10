@@ -74,7 +74,7 @@ entretien-voiture-hybride-ce-que-fait-un-mecanicien | Voiture hybride : quel ent
 carrosserie-rayure-bosse-parking-saint-gilles | FAIT le 07/12/2026
 jante-rayee-trottoir-reparer-ou-remplacer-saint-paul | FAIT le 08/12/2026
 utilitaire-artisan-entretien-le-port-sans-immobiliser | FAIT le 09/12/2026
-volant-qui-vibre-a-vitesse-route-des-tamarins | Volant qui vibre sur la route des Tamarins : équilibrage ou autre ? | priorité 2 ; équilibrage, jante voilée, pneu déformé, disques
+volant-qui-vibre-a-vitesse-route-des-tamarins | FAIT le 10/12/2026
 voyant-pression-pneus-allume-capteur-ou-crevaison | Voyant de pression des pneus allumé : capteur ou crevaison lente ? | priorité 2 ; TPMS, réinitialisation, chaleur, valves
 aquaplaning-pluies-tropicales-pneus-reflexes | Aquaplaning sous les pluies tropicales : pneus et bons réflexes | priorité 2 ; profondeur de sculpture, pression, vitesse, ravines (sans chiffre réglementaire ferme)
 phares-jaunis-opaques-soleil-reunion | Phares jaunis ou opaques à cause du soleil : que faire ? | priorité 2 ; rénovation, éclairage la nuit dans les Hauts, contrôle technique « renseignez-vous »
