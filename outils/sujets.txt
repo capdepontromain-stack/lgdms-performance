@@ -79,5 +79,5 @@ voyant-pression-pneus-allume-capteur-ou-crevaison | FAIT le 11/12/2026
 aquaplaning-pluies-tropicales-pneus-reflexes | FAIT le 14/12/2026
 phares-jaunis-opaques-soleil-reunion | FAIT le 15/12/2026
 courroie-accessoires-qui-siffle-temps-humide | FAIT le 16/12/2026
-voiture-immobilisee-pendant-les-vacances-batterie-pneus | Voiture qui ne roule pas pendant les vacances : batterie, pneus, freins | priorité 2 ; départ en métropole, chaleur, disques rouillés, redémarrage
+voiture-immobilisee-pendant-les-vacances-batterie-pneus | FAIT le 17/12/2026
 ventilateur-qui-tourne-apres-arret-moteur | Ventilateur qui tourne après l'arrêt du moteur : normal ou pas ? | priorité 2 ; chaleur de l'Ouest, refroidissement, relais, batterie qui se vide
