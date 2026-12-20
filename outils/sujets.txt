@@ -84,7 +84,7 @@ ventilateur-qui-tourne-apres-arret-moteur | FAIT le 18/12/2026
 
 ## Idées ajoutées le 19/12/2026 (fin de saison chaude, cyclones de janvier à mars, rentrée scolaire)
 preparer-sa-voiture-alerte-cyclonique-orange | Alerte orange cyclonique : préparer sa voiture avant | priorité 2 ; plein, batterie, stationnement à l'abri, ce qu'on évite (sans règle officielle ferme)
-essuie-glaces-qui-brouillent-pluie-saint-paul | Essuie-glaces qui laissent des traces sous la pluie à Saint-Paul | priorité 1 ; balais durcis au soleil, lave-glace, pare-brise, remplacement à domicile
+essuie-glaces-qui-brouillent-pluie-saint-paul | FAIT le 20/12/2026
 voiture-rentree-scolaire-check-up-la-possession | Check-up voiture avant la rentrée de janvier à La Possession | priorité 1 ; trajets école, pneus, freins, clim, niveaux, à domicile
 mecanicien-a-domicile-saint-gilles-les-hauts-entretien | Mécanicien à domicile à Saint-Gilles les Hauts : entretien sur place | priorité 1 ; vidange, freins, batterie, diagnostic, routes pentues
 garage-pres-de-l-hermitage-entretien-pneus | Garage près de L'Hermitage : pneus et entretien sans perdre sa journée | priorité 1 ; à domicile ou atelier de La Saline les Hauts
