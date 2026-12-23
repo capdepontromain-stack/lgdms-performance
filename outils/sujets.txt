@@ -87,7 +87,7 @@ preparer-sa-voiture-alerte-cyclonique-orange | Alerte orange cyclonique : prépa
 essuie-glaces-qui-brouillent-pluie-saint-paul | FAIT le 20/12/2026
 voiture-rentree-scolaire-check-up-la-possession | FAIT le 21/12/2026
 mecanicien-a-domicile-saint-gilles-les-hauts-entretien | FAIT le 22/12/2026
-garage-pres-de-l-hermitage-entretien-pneus | Garage près de L'Hermitage : pneus et entretien sans perdre sa journée | priorité 1 ; à domicile ou atelier de La Saline les Hauts
+garage-pres-de-l-hermitage-entretien-pneus | FAIT le 23/12/2026
 vitres-electriques-bloquees-humidite | Vitre électrique bloquée ou lente : humidité, moteur ou bouton ? | priorité 2 ; saison des pluies, pas de bricolage électrique risqué
 bruit-de-moteur-claquement-a-froid | Claquement moteur à froid qui disparaît à chaud : grave ou pas ? | priorité 2 ; poussoirs, niveau d'huile, distribution, diagnostic
 pare-brise-fissure-impact-chaleur | Impact sur le pare-brise : pourquoi la chaleur le fait fissurer | priorité 2 ; gravillons route des Tamarins, clim, renseignez-vous auprès de l'assurance
