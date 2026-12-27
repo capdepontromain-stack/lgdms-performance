@@ -90,7 +90,7 @@ mecanicien-a-domicile-saint-gilles-les-hauts-entretien | FAIT le 22/12/2026
 garage-pres-de-l-hermitage-entretien-pneus | FAIT le 23/12/2026
 vitres-electriques-bloquees-humidite | FAIT le 25/12/2026
 bruit-de-moteur-claquement-a-froid | FAIT le 26/12/2026
-pare-brise-fissure-impact-chaleur | Impact sur le pare-brise : pourquoi la chaleur le fait fissurer | priorité 2 ; gravillons route des Tamarins, clim, renseignez-vous auprès de l'assurance
+pare-brise-fissure-impact-chaleur | FAIT le 27/12/2026
 voiture-qui-consomme-trop-carburant | Voiture qui consomme plus que d'habitude : les causes à vérifier | priorité 2 ; pneus sous-gonflés, filtre, sonde, freins qui frottent, clim
 echappement-sport-bruit-et-regles | Échappement sport : bruit, choix et précautions | priorité 3 ; renseignez-vous sur l'homologation, voisinage, entretien
 
