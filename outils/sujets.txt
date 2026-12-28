@@ -91,6 +91,17 @@ garage-pres-de-l-hermitage-entretien-pneus | FAIT le 23/12/2026
 vitres-electriques-bloquees-humidite | FAIT le 25/12/2026
 bruit-de-moteur-claquement-a-froid | FAIT le 26/12/2026
 pare-brise-fissure-impact-chaleur | FAIT le 27/12/2026
-voiture-qui-consomme-trop-carburant | Voiture qui consomme plus que d'habitude : les causes à vérifier | priorité 2 ; pneus sous-gonflés, filtre, sonde, freins qui frottent, clim
+voiture-qui-consomme-trop-carburant | FAIT le 28/12/2026
 echappement-sport-bruit-et-regles | Échappement sport : bruit, choix et précautions | priorité 3 ; renseignez-vous sur l'homologation, voisinage, entretien
 
+## Idées ajoutées le 28/12/2026 (cyclones de janvier à mars, rentrée, quartiers de Saint-Paul)
+mecanicien-a-domicile-plateau-caillou-eperon | Mécanicien à domicile à Plateau Caillou et à l'Éperon | priorité 1 ; quartiers de Saint-Paul proches de La Saline les Hauts, entretien, diagnostic, résidences et parkings
+garage-le-guillaume-bellemene-hauts-de-saint-paul | Entretien auto au Guillaume et à Bellemène : garage ou domicile ? | priorité 1 ; Hauts de Saint-Paul, routes pentues, freins, embrayage, déplacement sur place
+changement-pneus-a-domicile-saint-leu | Changer ses pneus à domicile à Saint-Leu | priorité 1 ; montage, équilibrage, usure liée aux Hauts de Saint-Leu (angle différent de l'article Saint-Paul du 10/10)
+diagnostic-auto-a-domicile-le-port-la-possession | Diagnostic auto à domicile au Port et à La Possession | priorité 1 ; voyants, valise, parkings d'entreprise, avant achat
+vidange-a-domicile-saint-paul-centre-et-hauts | Vidange à domicile à Saint-Paul, du centre-ville aux Hauts | priorité 1 ; déroulé, huile usagée récupérée, trajets courts et bouchons
+pedale-de-frein-molle-ou-qui-s-enfonce | Pédale de frein molle ou qui s'enfonce : que faire ? | priorité 2 ; liquide, air dans le circuit, fuite ; ne pas rouler, ne pas bricoler
+fuite-sous-la-voiture-reconnaitre-le-liquide | Tache sous la voiture : reconnaître le liquide qui fuit | priorité 2 ; eau de clim (normal), huile, liquide de refroidissement, frein, direction ; couleurs et emplacements
+liquide-de-frein-quand-le-changer-humidite | Liquide de frein : pourquoi le changer en climat humide | priorité 2 ; absorbe l'humidité, descentes des Hauts, « en général » selon le constructeur
+pneus-uses-temoin-d-usure-quand-changer | Pneus usés : lire le témoin d'usure et savoir quand changer | priorité 2 ; pluie, usure irrégulière, âge du pneu, « renseignez-vous » sur la règle
+bruit-de-suspension-claquement-dos-d-ane | Claquement sur les dos d'âne : biellette, silentbloc ou amortisseur ? | priorité 2 ; angle bruit (différent de l'article amortisseurs du 04/11)
