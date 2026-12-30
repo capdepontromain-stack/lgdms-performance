@@ -95,7 +95,7 @@ voiture-qui-consomme-trop-carburant | FAIT le 28/12/2026
 echappement-sport-bruit-et-regles | Échappement sport : bruit, choix et précautions | priorité 3 ; renseignez-vous sur l'homologation, voisinage, entretien
 
 ## Idées ajoutées le 28/12/2026 (cyclones de janvier à mars, rentrée, quartiers de Saint-Paul)
-mecanicien-a-domicile-plateau-caillou-eperon | Mécanicien à domicile à Plateau Caillou et à l'Éperon | priorité 1 ; quartiers de Saint-Paul proches de La Saline les Hauts, entretien, diagnostic, résidences et parkings
+mecanicien-a-domicile-plateau-caillou-eperon | FAIT le 30/12/2026
 garage-le-guillaume-bellemene-hauts-de-saint-paul | Entretien auto au Guillaume et à Bellemène : garage ou domicile ? | priorité 1 ; Hauts de Saint-Paul, routes pentues, freins, embrayage, déplacement sur place
 changement-pneus-a-domicile-saint-leu | Changer ses pneus à domicile à Saint-Leu | priorité 1 ; montage, équilibrage, usure liée aux Hauts de Saint-Leu (angle différent de l'article Saint-Paul du 10/10)
 diagnostic-auto-a-domicile-le-port-la-possession | Diagnostic auto à domicile au Port et à La Possession | priorité 1 ; voyants, valise, parkings d'entreprise, avant achat
