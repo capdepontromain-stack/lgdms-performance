@@ -96,7 +96,7 @@ echappement-sport-bruit-et-regles | Échappement sport : bruit, choix et précau
 
 ## Idées ajoutées le 28/12/2026 (cyclones de janvier à mars, rentrée, quartiers de Saint-Paul)
 mecanicien-a-domicile-plateau-caillou-eperon | FAIT le 30/12/2026
-garage-le-guillaume-bellemene-hauts-de-saint-paul | Entretien auto au Guillaume et à Bellemène : garage ou domicile ? | priorité 1 ; Hauts de Saint-Paul, routes pentues, freins, embrayage, déplacement sur place
+garage-le-guillaume-bellemene-hauts-de-saint-paul | FAIT le 31/12/2026
 changement-pneus-a-domicile-saint-leu | Changer ses pneus à domicile à Saint-Leu | priorité 1 ; montage, équilibrage, usure liée aux Hauts de Saint-Leu (angle différent de l'article Saint-Paul du 10/10)
 diagnostic-auto-a-domicile-le-port-la-possession | Diagnostic auto à domicile au Port et à La Possession | priorité 1 ; voyants, valise, parkings d'entreprise, avant achat
 vidange-a-domicile-saint-paul-centre-et-hauts | Vidange à domicile à Saint-Paul, du centre-ville aux Hauts | priorité 1 ; déroulé, huile usagée récupérée, trajets courts et bouchons
